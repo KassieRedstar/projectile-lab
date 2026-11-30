@@ -5,11 +5,3 @@ Created on Mon Nov 30 15:15:44 2026
 @author: rensk
 """
 
-# Python cache files
-__pycache__/
-*.py[cod]
-# Virtual environments
-.venv/
-venv/
-# Spyder settings
-.spyproject/
